@@ -1,0 +1,26 @@
+.container{
+    display:flex;
+    justify-content: space-evenly;
+}
+.box{
+    width: 60px;
+    height: 20px;
+    border-radius: 14px;
+      text-align: center;
+}
+#box1{
+    background-color: rgb(88, 88, 185);
+  
+}
+#box2{
+    background-color: rgb(71, 71, 202);
+    text-align: center;
+}
+#box3{
+    background-color: rgb(75, 75, 167);
+    text-align: center;
+}
+#box4{
+    background-color: rgb(83, 83, 179);
+    text-align: center;
+}
